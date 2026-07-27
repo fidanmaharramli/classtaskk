@@ -1,0 +1,14 @@
+C:\Users\User\source\repos\classtaskk\classtaskk\bin\Debug\net10.0\classtaskk.exe
+C:\Users\User\source\repos\classtaskk\classtaskk\bin\Debug\net10.0\classtaskk.deps.json
+C:\Users\User\source\repos\classtaskk\classtaskk\bin\Debug\net10.0\classtaskk.runtimeconfig.json
+C:\Users\User\source\repos\classtaskk\classtaskk\bin\Debug\net10.0\classtaskk.dll
+C:\Users\User\source\repos\classtaskk\classtaskk\bin\Debug\net10.0\classtaskk.pdb
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.AssemblyInfo.cs
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.dll
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\refint\classtaskk.dll
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.pdb
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\classtaskk.genruntimeconfig.cache
+C:\Users\User\source\repos\classtaskk\classtaskk\obj\Debug\net10.0\ref\classtaskk.dll
